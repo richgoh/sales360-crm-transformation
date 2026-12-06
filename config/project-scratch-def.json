@@ -1,0 +1,9 @@
+{
+  "orgName": "NOVALINK Distribution Group - Sales360",
+  "edition": "Developer",
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}
